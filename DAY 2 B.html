@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Cards</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f4f4f4;
+    }
+
+    .card-container {
+      display: flex;
+      justify-content: space-around; /* space between cards */
+      gap: 20px; /* spacing between cards */
+      flex-wrap: wrap; /* allows wrapping on smaller screens */
+    }
+
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 250px;
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #333;
+    }
+
+    .card p {
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h1>Flexbox with Three Cards</h1>
+  <div class="card-container">
+    <div class="card">
+      <h3>Card One</h3>
+      <p>This is the first card content.</p>
+    </div>
+    <div class="card">
+      <h3>Card Two</h3>
+      <p>This is the second card content.</p>
+    </div>
+    <div class="card">
+      <h3>Card Three</h3>
+      <p>This is the third card content.</p>
+    </div>
+  </div>
+</body>
+</html>

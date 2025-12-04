@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .box1 {
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            margin: 10px;
+            position: relative;/*WITHOUT USING POSITION RELATIVE Z-INDEX WILL NOT WORK----USED FOR WHICH BOX SHOULD BE OVERLAYED ON THE OTHER BOX */
+            left: 50px;
+            top: 50px;
+            z-index: 1;
+        }
+
+        .box2 {
+            width:100px;
+            height:100px;
+            background-color: blanchedalmond;
+            margin:10px;
+            left: 50px;
+            top:50px;
+            z-index: 5;
+
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Box added here -->
+    <div class="box1">BOX1</div>
+    <div class="box2"BOX2</div>
+
+</body>
+</html>
